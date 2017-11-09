@@ -1,7 +1,30 @@
 
 # Integrated Partner App  
 
-IPA is a combination of Genie and Partner Apps. Reason to build an IPA is to avoid two apps used by the Partner for their assessment and other works. 
+IPA is a combination of Genie and Partner Apps. Reason to build an IPA is to avoid two apps used by the Partner for their assessment and other works.
+
+## How to build and run the app
+
+* Set the [application id](https://developer.android.com/studio/build/application-id.html) value in `appId` variable in root [build.gradle](https://github.com/ekstep/Integrated-Partner-App/blob/master/build.gradle#L12).
+* Open [authorites.xml](https://github.com/ekstep/Integrated-Partner-App/blob/master/partnerapp/src/main/res/values/authorities.xml) and replace `YOUR_APP_ID` with your applicationId. For example applicaitonId is "org.ekstep.ipa". then
+
+```xml
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="authority_profiles">org.ekstep.ipa.profiles</string>
+    <string name="authority_telemetry">org.ekstep.ipa.telemetry</string>
+    <string name="authority_partner">org.ekstep.ipa.partner</string>
+    <string name="authority_content">org.ekstep.ipa.content</string>
+    <string name="authority_summarizer">org.ekstep.ipa.summarizer</string>
+</resources>
+```
+* App download the student data from the Google Sheets. Please follow the link for Sample Sheets format 
+[Sample Data](https://docs.google.com/spreadsheets/d/1syYARKCZp96BAxR-vOtKw810r7kVx8BcizXCs6tEHWk/edit?usp=sharing). 
+* Create a Project in Google Console the App and Enable Google Drive & Sheets API. 
+Follow these guides for more Information
+
+[Sheets API](https://developers.google.com/sheets/api/quickstart/android )
+[Drive API](https://developers.google.com/drive/android/get-started)
+
 
 
 ## Partner Configuration file
@@ -108,15 +131,3 @@ mUserService.setCurrentUser(uid, new IResponseHandler<Void>() {
     }
 });
 ```
-
-
-## Download Student Data from Google Excel
-
-Enable Google Drive and Sheets API from [https://developer.google.com](https://developer.google.com) 
-
-Follow the quick start in Page for Sheets API and Drive API: [https://developers.google.com/sheets/api/quickstart/android](https://developers.google.com/sheets/api/quickstart/android)
-
-[https://developers.google.com/drive/android/get-started](https://developers.google.com/drive/android/get-started)
-
-
-
