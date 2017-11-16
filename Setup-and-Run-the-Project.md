@@ -20,7 +20,14 @@ Follow these guides for more Information
 [Sheets API](https://developers.google.com/sheets/api/quickstart/android )
 [Drive API](https://developers.google.com/drive/android/get-started)
 
+## GenieSDK API Keys
+GenieSDK needs following values for Internal API calls. All these values passed through apps [build.gradle](https://github.com/ekstep/Integrated-Partner-App/blob/master/partnerapp/build.gradle) file. 
 
+* PRODUCER_ID
+* CHANNEL_ID
+* MOBILE_APP_CONSUMER
+* MOBILE_APP_KEY
+* MOBILE_APP_SECRET
 
 ## Partner Configuration file
 The configuration file contains the information need by the Partner Apps. You'll find `partner_config.json` files under `partnerapp/src/main/res/raw` path in the app
