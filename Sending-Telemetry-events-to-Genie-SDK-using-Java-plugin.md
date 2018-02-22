@@ -29,6 +29,10 @@ Initialize the Genie SDK in before using any Genie API.
 ```
 `appQualifier` is the Authority which used to interact with particular GenieSDK content provider, More about [Authority](http://developer.android.com/guide/topics/providers/content-provider-creating.html#ContentURI)
 
+```java 
+appQualifier = args.getString(0);
+```
+
 # Send Telemetry Data to Genie services: 
 
 Sending the Telemetry to Genie-SDK using the Telemetry Service provided by the Genie-SDK.
