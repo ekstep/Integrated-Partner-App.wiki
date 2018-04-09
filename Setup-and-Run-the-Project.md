@@ -24,6 +24,7 @@ Follow these guides for more Information
 GenieSDK needs following values for Internal API calls. All these values passed through apps [build.gradle](https://github.com/ekstep/Integrated-Partner-App/blob/master/partnerapp/build.gradle) file. 
 
 * PRODUCER_ID
+* PRODUCER_UNIQUE_ID
 * CHANNEL_ID
 * MOBILE_APP_CONSUMER
 * MOBILE_APP_KEY
@@ -32,12 +33,13 @@ GenieSDK needs following values for Internal API calls. All these values passed 
 ## Partner Configuration file
 The configuration file contains the information need by the Partner Apps. You'll find `partner_config.json` files under `partnerapp/src/main/res/raw` path in the app
 
-**partner.id** - Id used by the Partner.  
-**partner.public_key** - Public Key used by Genie SDK for encrypting the Private data.  
-**partner.channel** - List of the channel used as a filter for display, search content.  
+**partner.id** - Id used for the Partner (Provided by **Ekstep**).  
+**partner.public_key** - Public Key used by Genie SDK for encrypting the Private data (Provided by **Partner**).  
+**partner.channel** - List of the channel used as a filter for displaying, searching customised content in Genie (Provided by **Ekstep**, check with the partner do they require this feature).  
 **partner.audience** - It'll take two possible values like `learner` and `instructor`.    
 **partner.language** - Set the display language in the Application.   
-**partner.tag** - Create Program Tag using the given information from the array list.
+**partner.tag** - Create Program Tag using the given information from the array list, used to tag telemetry data with provided partner tag. (By default we use **partner ID** as tag, check with the partner if they require any other tags).
+
  
 
 ```json
