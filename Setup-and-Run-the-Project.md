@@ -27,7 +27,7 @@ GenieSDK needs following values for Internal API calls. All these values passed 
 * **PRODUCER_UNIQUE_ID:**
 * **CHANNEL_ID:**
 * **MOBILE_APP_CONSUMER:** This is User-ID/Username.
-* **MOBILE_APP_KEY:** A unique string identifying the JWT credentials.
+* **MOBILE_APP_KEY:** An unique string identifying the JWT credentials.
 * **MOBILE_APP_SECRET:** `Secret` is used to sign JWTs for this credentials as APIs uses JSON Web Tokens(JWT) to authenticate.
 
 ## Partner Configuration file(
