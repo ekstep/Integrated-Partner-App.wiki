@@ -23,12 +23,12 @@ Follow these guides for more Information
 ## GenieSDK API Keys
 GenieSDK needs following values for Internal API calls. All these values passed through apps [build.gradle](https://github.com/ekstep/Integrated-Partner-App/blob/master/partnerapp/build.gradle) file. 
 
-* PRODUCER_ID: Producer information. Generally, the App which is creating the event. For example: For Partners, it would be **`<env>.<parnter-ID>.app`**.
-* PRODUCER_UNIQUE_ID
-* CHANNEL_ID
-* MOBILE_APP_CONSUMER: This is User-ID/Username.
-* MOBILE_APP_KEY: A unique string identifying the JWT credentials.
-* MOBILE_APP_SECRET: `Secret` is used to sign JWTs for this credentials as APIs uses JSON Web Tokens(JWT) to authenticate.
+* **PRODUCER_ID:** Producer information. Generally, the App which is creating the event. For example: For Partners, it would be **`<env>.<parnter-ID>.app`**.
+* **PRODUCER_UNIQUE_ID:**
+* **CHANNEL_ID:**
+* **MOBILE_APP_CONSUMER:** This is User-ID/Username.
+* **MOBILE_APP_KEY:** A unique string identifying the JWT credentials.
+* **MOBILE_APP_SECRET:** `Secret` is used to sign JWTs for this credentials as APIs uses JSON Web Tokens(JWT) to authenticate.
 
 ## Partner Configuration file(
 The configuration file contains the information need by the Partner Apps. You'll find `partner_config.json` files under `partnerapp/src/main/res/raw` path in the app
