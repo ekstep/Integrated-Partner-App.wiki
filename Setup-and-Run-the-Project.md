@@ -23,22 +23,22 @@ Follow these guides for more Information
 ## GenieSDK API Keys
 GenieSDK needs following values for Internal API calls. All these values passed through apps [build.gradle](https://github.com/ekstep/Integrated-Partner-App/blob/master/partnerapp/build.gradle) file. 
 
-* PRODUCER_ID
+* PRODUCER_ID: Producer information. Generally, the App which is creating the event. For example: For Partners, it would be **`<env>.<parnter-ID>.app`**.
 * PRODUCER_UNIQUE_ID
 * CHANNEL_ID
-* MOBILE_APP_CONSUMER
-* MOBILE_APP_KEY
-* MOBILE_APP_SECRET
+* MOBILE_APP_CONSUMER: This is User-ID/Username.
+* MOBILE_APP_KEY: A unique string identifying the JWT credentials.
+* MOBILE_APP_SECRET: `Secret` is used to sign JWTs for this credentials as APIs uses JSON Web Tokens(JWT) to authenticate.
 
-## Partner Configuration file
+## Partner Configuration file(
 The configuration file contains the information need by the Partner Apps. You'll find `partner_config.json` files under `partnerapp/src/main/res/raw` path in the app
 
 **partner.id** - Id used for the Partner (Provided by **Ekstep**).  
 **partner.public_key** - Public Key used by Genie SDK for encrypting the Private data (Provided by **Partner**).  
-**partner.channel** - List of the channel used as a filter for displaying, searching customised content in Genie (Provided by **Ekstep**, check with the partner do they require this feature).  
+**partner.channel** - List of the channel used as a filter for displaying, searching customized content in Genie (Provided by **Ekstep**, check with the partner do they require this feature).  
 **partner.audience** - It'll take two possible values like `learner` and `instructor`.    
 **partner.language** - Set the display language in the Application.   
-**partner.tag** - Create Program Tag using the given information from the array list, used to tag telemetry data with provided partner tag. (By default we use **partner ID** as tag, check with the partner if they require any other tags).
+**partner.tag** - Create Program Tag using the given information from the array list, used to tag telemetry data with provided partner tag. (By default we use **partner ID** as a tag, check with the partner if they require any other tags).
 
  
 
